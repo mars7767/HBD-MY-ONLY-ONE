@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>عيد ميلاد سعيد يا أغلى ما عندي</title>
+    <link rel="stylesheet" href="rayan.css" />
+  </head>
+  <body>
+    <div class="floaties" id="floaties" aria-hidden="true"></div>
+
+    <audio id="song" src="enta-omri.mp3" preload="auto"></audio>
+    <button id="sound-toggle" class="sound-toggle" type="button" aria-label="إيقاف الموسيقى" hidden>🔊</button>
+
+    <!-- الشاشة 1: الظرف -->
+    <main id="envelope-screen" class="screen is-active">
+      <svg class="bow" viewBox="0 0 120 70" aria-hidden="true">
+        <path d="M60 35 C40 5, 8 4, 8 30 C8 58, 40 62, 60 35Z" fill="#e63950"/>
+        <path d="M60 35 C80 5, 112 4, 112 30 C112 58, 80 62, 60 35Z" fill="#e63950"/>
+        <path d="M60 35 C44 18, 24 16, 20 28" fill="none" stroke="#ff8a98" stroke-width="3" stroke-linecap="round"/>
+        <path d="M60 35 C76 18, 96 16, 100 28" fill="none" stroke="#ff8a98" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="60" cy="35" r="11" fill="#c92a40"/>
+      </svg>
+      <h1 class="big-title">عيد ميلاد سعيد يا أغلى ما عندي 🎂</h1>
+
+      <button id="envelope" class="envelope" type="button" aria-label="افتحي الظرف">
+        <span class="env-back"></span>
+        <span class="paper"><i>♥</i></span>
+        <span class="env-front"></span>
+        <span class="env-flap"></span>
+        <span class="seal">♥</span>
+      </button>
+
+      <p class="hint">اضغطي على الظرف 💌</p>
+    </main>
+
+    <!-- الشاشة 2: الرسائل -->
+    <main id="reader" class="screen">
+      <div class="dots" id="dots" aria-hidden="true"></div>
+      <article class="letter" id="letter" aria-live="polite">
+        <h2 id="letter-title"></h2>
+        <div class="stitch" aria-hidden="true"></div>
+        <div id="letter-text"></div>
+      </article>
+      <div class="nav">
+        <button id="prev-button" class="btn btn-ghost" type="button">السابق</button>
+        <button id="next-button" class="btn btn-primary" type="button">التالي</button>
+        <button id="replay-button" class="btn btn-primary" type="button" hidden>قراءة الرسائل مرة أخرى 💗</button>
+      </div>
+    </main>
+
+    <!-- الشاشة 3: الباقة (فيديو من lily_love.py) -->
+    <main id="bouquet" class="screen">
+      <video id="bouquet-video" src="bouquet.mp4" muted playsinline preload="auto"></video>
+      <button id="bouquet-back" class="btn btn-ghost" type="button">رجوع للرسائل</button>
+    </main>
+
+    <script src="rayan.js"></script>
+  </body>
+</html>
